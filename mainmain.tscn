@@ -355,7 +355,7 @@ rule = SubResource("Resource_tc83x")
 [node name="Glade Yellow Orb" parent="Subregions/Glade/START" index="4" unique_id=1198483684 instance=ExtResource("4_3a20b")]
 position = Vector2(110, -117)
 texture = SubResource("AtlasTexture_ef8bs")
-location_name = "Glade Yellow Orb (13,15)("
+location_name = "Glade Yellow Orb (13,15)"
 location_id = 3301
 rule = SubResource("Resource_6ca01")
 
@@ -662,7 +662,7 @@ polygon = PackedVector2Array(1531, 294, 1531, 301, 1549, 301, 1561, 313, 1668, 3
 modulate = Color(1, 0, 0, 1)
 position = Vector2(1675, 320)
 rotation = 1.5707964
-connection_name = "GladeWestCastle -> GladeCastle Entrance"
+connection_name = "GladeWestCastle -> GladeCastleEntrance"
 
 [node name="ToCastlePaintings" parent="Subregions/Glade/GladeWestCastle" index="1" unique_id=2048166368 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1654, 308)
