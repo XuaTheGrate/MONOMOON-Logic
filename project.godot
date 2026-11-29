@@ -17,6 +17,7 @@ config/icon="res://icon.svg"
 [global_group]
 
 Events=""
+Regions=""
 
 [physics]
 

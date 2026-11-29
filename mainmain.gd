@@ -98,9 +98,18 @@ var list_of_items = [
 	"Worms",
 ]
 
+var used_rule_ids: Array[int] = []
+
 func compress_rule(rule: RuleBase) -> Array[String]:
+	if rule.get_instance_id() in used_rule_ids and rule is not RuleTrue:
+		push_error("Duplicate resource ID found for '%s'" % rule)
+	else:
+		used_rule_ids.append(rule.get_instance_id())
+	
 	if rule is RuleTrue: return []
+	
 	var r: Array[String] = []
+	
 	if rule is RuleHas:
 		r.append(rule.item)
 	elif rule is RuleHasAll or rule is RuleHasAny:
@@ -114,7 +123,7 @@ func compress_rule(rule: RuleBase) -> Array[String]:
 
 func verify() -> bool:
 	var subregions = []
-	for node: Region in $Subregions.get_children():
+	for node: Region in get_tree().get_nodes_in_group(&"Regions"):
 		if node.name in subregions:
 			push_error("Duplicate subregion name '%s'" % node.name)
 			return false
@@ -128,7 +137,7 @@ func verify() -> bool:
 			return false
 		events.append(n)
 	
-	for region: Region in $Subregions.get_children():
+	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is LogicalBase:
 				var items = compress_rule(child.rule)
@@ -158,7 +167,7 @@ func _ready() -> void:
 	
 	var data: Dictionary = {}
 	
-	for subregion: Region in $Subregions.get_children():
+	for subregion: Region in get_tree().get_nodes_in_group(&"Regions"):
 		data[subregion.name] = subregion.to_json()
 	
 	if FileAccess.file_exists("res://output.json.bak"):

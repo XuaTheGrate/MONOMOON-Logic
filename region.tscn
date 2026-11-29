@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="1_rtl5y"]
 
-[node name="Region" type="Polygon2D" unique_id=1025167529]
+[node name="Region" type="Polygon2D" unique_id=1025167529 groups=["Regions"]]
 script = ExtResource("1_rtl5y")
