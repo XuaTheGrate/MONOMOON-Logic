@@ -64,11 +64,6 @@ script = ExtResource("9_o4lsl")
 item = "CastleOpenDoor"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
-[sub_resource type="Resource" id="Resource_6ca01"]
-script = ExtResource("9_o4lsl")
-item = "GladeMapButton"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
 [sub_resource type="Resource" id="Resource_jw7f1"]
 script = ExtResource("12_hhja0")
 item_names = Array[String](["Ability: Self Infusion", "CastleDrawbridge"])
@@ -98,6 +93,11 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 script = ExtResource("12_hhja0")
 item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
 metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_3qyhx"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Ability: Self Infusion", "Moonlight Platforms"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_qs5c0"]
 script = ExtResource("13_iaru6")
@@ -284,6 +284,36 @@ script = ExtResource("13_iaru6")
 item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
+[sub_resource type="Resource" id="Resource_m8hdn"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Bouncy Flowers"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_uy418"]
+script = ExtResource("9_o4lsl")
+item = "Bouncy Flowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_fo7j7"]
+script = ExtResource("9_o4lsl")
+item = "Bouncy Flowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_l8s02"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_yw2e3"]
+script = ExtResource("9_o4lsl")
+item = "Bouncy Flowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_aosof"]
+script = ExtResource("9_o4lsl")
+item = "Ability: Frame Locking"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
@@ -322,21 +352,21 @@ connection_name = "START -> GladeCastleEntrance"
 connects_to = NodePath("../../GladeCastleEntrance")
 rule = SubResource("Resource_tc83x")
 
-[node name="Glade Yellow Orb" parent="Subregions/START" index="4" unique_id=1198483684 instance=ExtResource("4_3a20b")]
+[node name="Glade Yellow Orb" parent="Subregions/Glade/START" index="4" unique_id=1198483684 instance=ExtResource("4_3a20b")]
 position = Vector2(110, -117)
 texture = SubResource("AtlasTexture_ef8bs")
 location_name = "Glade Yellow Orb (13,15)("
 location_id = 3301
 rule = SubResource("Resource_6ca01")
 
-[node name="ToGladeAboveStartButton" parent="Subregions/START" index="5" unique_id=224168375 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeAboveStartButton" parent="Subregions/Glade/START" index="5" unique_id=224168375 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(-82, -83)
 rotation = -1.5707964
 connection_name = "START -> GladeAboveStartButton"
 connects_to = NodePath("../../GladeAboveStartButton")
 rule = SubResource("Resource_4slts")
 
-[node name="ToGladeWestOfStart" parent="Subregions/START" index="6" unique_id=1141033304 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeWestOfStart" parent="Subregions/Glade/START" index="6" unique_id=1141033304 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-98, -75)
 rotation = 3.1415927
@@ -483,7 +513,7 @@ rule = SubResource("Resource_xxl2e")
 [node name="GladeEastCastleQuill" parent="Subregions/Glade" index="5" unique_id=1908397195 instance=ExtResource("2_kv4ac")]
 position = Vector2(1027, 1)
 color = Color(1, 1, 0, 0.41960785)
-polygon = PackedVector2Array(-201, -61, -160, -61, -156, -57, -150, -57, -146, -53, -146, -44, -163, -44, -173, -34, -173, -26, -181, -26, -186, -21, -186, -16, -201, -16)
+polygon = PackedVector2Array(-485, -63, -160, -61, -156, -57, -150, -57, -146, -53, -146, -44, -163, -44, -173, -34, -173, -26, -181, -26, -186, -21, -186, -16, -485, -15)
 uv = PackedVector2Array(-201, -61, -126, -53, -140, -19, -222, -30)
 metadata/_edit_lock_ = true
 
@@ -498,6 +528,19 @@ self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-143, -49)
 connection_name = "GladeEastCastleQuill -> SkyRuinsEntrance"
 connects_to = NodePath("../../../Sky Ruins/SkyRuinsEntrance")
+
+[node name="ToGladeCastleEast" parent="Subregions/Glade/GladeEastCastleQuill" index="2" unique_id=1835912554 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(-225, -15)
+rotation = 1.5707964
+connection_name = "GladeEastCastleQuill -> GladeCastleEast"
+connects_to = NodePath("../../../GladeCastleEast")
+
+[node name="Glade Golden Quill" parent="Subregions/Glade/GladeEastCastleQuill" index="3" unique_id=1106568041 instance=ExtResource("4_3a20b")]
+position = Vector2(-427, -50)
+texture = ExtResource("19_eiqr5")
+location_name = "Glade Golden Quill (16,14)"
+location_id = 4000
+rule = SubResource("Resource_3qyhx")
 
 [node name="GladeEastBottomLeftSkyRuins" parent="Subregions/Glade" index="6" unique_id=425047784 instance=ExtResource("2_kv4ac")]
 position = Vector2(1285, -32)
@@ -744,7 +787,7 @@ connection_name = "CastlePaintings -> CastleFireRoom"
 connects_to = NodePath("../../CastleFireRoom")
 rule = SubResource("Resource_340bl")
 
-[node name="ToGladeWestCastle" parent="Subregions/CastlePaintings" index="12" unique_id=1344995597 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeWestCastle" parent="Subregions/Castle/CastlePaintings" index="12" unique_id=1344995597 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-120, -43)
 connection_name = "CastlePaintings -> GladeWestCastle"
