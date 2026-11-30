@@ -19,6 +19,8 @@
 [ext_resource type="Script" uid="uid://dsh5g2ydiho11" path="res://rules/rule_or.gd" id="15_04ivm"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="18_eiqr5"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="19_eiqr5"]
+[ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="19_mdm1d"]
+[ext_resource type="Script" uid="uid://m14o5tan0nb4" path="res://rules/rule_true.gd" id="20_n2kko"]
 
 [sub_resource type="Resource" id="Resource_tc83x"]
 script = ExtResource("9_o4lsl")
@@ -54,6 +56,11 @@ script = ExtResource("15_04ivm")
 children = Array[ExtResource("13_04ivm")]([SubResource("Resource_3f5hq"), SubResource("Resource_qhxrd")])
 metadata/_custom_type_script = "uid://dsh5g2ydiho11"
 
+[sub_resource type="Resource" id="Resource_xptxi"]
+script = ExtResource("9_o4lsl")
+item = "Ability: Self Infusion"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
 [sub_resource type="Resource" id="Resource_etcax"]
 script = ExtResource("12_hhja0")
 item_names = Array[String](["Ability: Self Infusion", "CastleDrawbridge"])
@@ -62,6 +69,16 @@ metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
 [sub_resource type="Resource" id="Resource_b2nf2"]
 script = ExtResource("9_o4lsl")
 item = "CastleOpenDoor"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_hrniu"]
+script = ExtResource("9_o4lsl")
+item = "GladeMapButton"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_qf1td"]
+script = ExtResource("9_o4lsl")
+item = "GladeWarehouseButton"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_jw7f1"]
@@ -142,6 +159,168 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 [sub_resource type="Resource" id="Resource_aosof"]
 script = ExtResource("9_o4lsl")
 item = "Ability: Frame Locking"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_wafyo"]
+script = ExtResource("9_o4lsl")
+item = "Ability: Self Infusion"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_epkxe"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "GladeHorizontalPulleyButton"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_00o4b"]
+script = ExtResource("15_04ivm")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_wafyo"), SubResource("Resource_epkxe")])
+metadata/_custom_type_script = "uid://dsh5g2ydiho11"
+
+[sub_resource type="Resource" id="Resource_oym3q"]
+script = ExtResource("9_o4lsl")
+item = "Wind Blowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_rlkj8"]
+script = ExtResource("20_n2kko")
+metadata/_custom_type_script = "uid://m14o5tan0nb4"
+
+[sub_resource type="Resource" id="Resource_4tpkb"]
+script = ExtResource("19_mdm1d")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_oym3q"), SubResource("Resource_rlkj8")])
+metadata/_custom_type_script = "uid://brojiosbcfdih"
+
+[sub_resource type="Resource" id="Resource_d472g"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_0jc6j"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_jovf2"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Wind Blowers", "GladeWestBenchButton"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_dsacd"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_clwnn"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Wind Blowers", "Ability: Self Infusion"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_gfsue"]
+script = ExtResource("19_mdm1d")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_dsacd"), SubResource("Resource_clwnn")])
+metadata/_custom_type_script = "uid://brojiosbcfdih"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oym3q"]
+atlas = ExtResource("18_eiqr5")
+region = Rect2(0, 0, 15, 0)
+
+[sub_resource type="Resource" id="Resource_fhhfc"]
+script = ExtResource("9_o4lsl")
+item = "Ability: Self Infusion"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_pacii"]
+script = ExtResource("9_o4lsl")
+item = "Wind Blowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_kasqs"]
+script = ExtResource("20_n2kko")
+metadata/_custom_type_script = "uid://m14o5tan0nb4"
+
+[sub_resource type="Resource" id="Resource_4240b"]
+script = ExtResource("19_mdm1d")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_pacii"), SubResource("Resource_kasqs")])
+metadata/_custom_type_script = "uid://brojiosbcfdih"
+
+[sub_resource type="Resource" id="Resource_mwtsn"]
+script = ExtResource("15_04ivm")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_fhhfc"), SubResource("Resource_4240b")])
+metadata/_custom_type_script = "uid://dsh5g2ydiho11"
+
+[sub_resource type="Resource" id="Resource_yrpvg"]
+script = ExtResource("9_o4lsl")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_8lxqi"]
+script = ExtResource("9_o4lsl")
+item = "GladeBelowStartButton"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_a2qpr"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Box Crabs", "Rail Platforms"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_1clhn"]
+script = ExtResource("15_04ivm")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_8lxqi"), SubResource("Resource_a2qpr")])
+metadata/_custom_type_script = "uid://dsh5g2ydiho11"
+
+[sub_resource type="Resource" id="Resource_f7gos"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Box Crabs", "Ability: Self Infusion"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_lyfs4"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Pulleys", "Ability: Self Infusion"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_ndomm"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Pulleys", "Ability: Self Infusion"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_k5fb1"]
+script = ExtResource("9_o4lsl")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_m310b"]
+script = ExtResource("9_o4lsl")
+item = "GladeWarehouseButton"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_ttsnp"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Ability: Soul Bond", "GladeWarehouseButton", "Box Crabs"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_ms4si"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Ability: Roll Bonk", "Box Crabs"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_k5dmd"]
+script = ExtResource("15_04ivm")
+children = Array[ExtResource("13_04ivm")]([SubResource("Resource_ttsnp"), SubResource("Resource_ms4si")])
+metadata/_custom_type_script = "uid://dsh5g2ydiho11"
+
+[sub_resource type="Resource" id="Resource_g4mkl"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["GladeWestBenchButton", "Pulleys"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_sqd43"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_tdocv"]
+script = ExtResource("9_o4lsl")
+item = "Ability: Self Infusion"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_ssnfm"]
@@ -314,6 +493,26 @@ script = ExtResource("13_iaru6")
 item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
+[sub_resource type="Resource" id="Resource_2eugp"]
+script = ExtResource("9_o4lsl")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_6k4i1"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_rywte"]
+script = ExtResource("9_o4lsl")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_qkfo2"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Box Crabs"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
@@ -366,12 +565,21 @@ connection_name = "START -> GladeAboveStartButton"
 connects_to = NodePath("../../GladeAboveStartButton")
 rule = SubResource("Resource_4slts")
 
-[node name="ToGladeWestOfStart" parent="Subregions/Glade/START" index="6" unique_id=1141033304 instance=ExtResource("7_v3fto")]
+[node name="ToGladeWestOfStart" parent="Subregions/Glade/START" index="6" unique_id=1141033304 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-98, -75)
 rotation = 3.1415927
 connection_name = "START -> GladeWestOfStart"
+connects_to = NodePath("../../GladeWestOfStart")
 rule = SubResource("Resource_cyfp4")
+
+[node name="ToGladeWestElevatorBench" parent="Subregions/Glade/START" index="7" unique_id=827261667 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 0, 1)
+position = Vector2(-212, -7)
+rotation = 3.1415927
+connection_name = "START -> GladeWestElevatorBench"
+connects_to = NodePath("../../GladeWestElevatorBench")
+rule = SubResource("Resource_xptxi")
 
 [node name="GladeCastleEntrance" parent="Subregions/Glade" index="1" unique_id=1355641381 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
@@ -407,17 +615,25 @@ connection_name = "GladeCastleEntrance -> CastleInterior"
 connects_to = NodePath("../../../Castle/CastleInterior")
 rule = SubResource("Resource_b2nf2")
 
-[node name="ToGladeCastleEntrance" parent="Subregions/Glade/GladeCastleEntrance" index="4" unique_id=488377615 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToSTART" parent="Subregions/Glade/GladeCastleEntrance" index="4" unique_id=488377615 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1429, 384)
 rotation = 3.1415927
-connection_name = "START -> GladeCastleEntrance"
-connects_to = NodePath("..")
-rule = SubResource("Resource_6ca01")
+connection_name = "GladeCastleEntrance -> START"
+connects_to = NodePath("../../START")
+rule = SubResource("Resource_hrniu")
 
 [node name="CastleOpenDoor" parent="Subregions/Glade/GladeCastleEntrance" index="5" unique_id=2065191707 instance=ExtResource("8_q0n7l")]
 position = Vector2(1860, 342)
 event_name = "CastleOpenDoor"
+
+[node name="ToGladeWestWarehouse" parent="Subregions/Glade/GladeCastleEntrance" index="6" unique_id=929983551 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0.5019608, 0, 1, 1)
+position = Vector2(1602, 454)
+rotation = 3.1415927
+connection_name = "GladeCastleEntrance -> GladeWestWarehouse"
+connects_to = NodePath("../../GladeWestWarehouse")
+rule = SubResource("Resource_qf1td")
 
 [node name="GladeCastleEast" parent="Subregions/Glade" index="2" unique_id=625616314 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1057, -209)
@@ -658,11 +874,12 @@ position = Vector2(-1261, -344)
 color = Color(1, 0, 1, 0.41960785)
 polygon = PackedVector2Array(1531, 294, 1531, 301, 1549, 301, 1561, 313, 1668, 314, 1668, 330, 1800, 330, 1800, 267, 1612, 267, 1610, 270, 1603, 270, 1580, 293, 1554, 293, 1550, 289, 1555, 289, 1561, 283, 1573, 283, 1609, 247, 1616, 247, 1616, 235, 1610, 228, 1574, 228, 1574, 222, 1568, 216, 1562, 216, 1555, 209, 1530, 209, 1526, 204, 1508, 204, 1508, 229, 1544, 229, 1568, 253, 1578, 253, 1578, 259, 1567, 270, 1555, 270)
 
-[node name="ToGladeCastleEntrance" parent="Subregions/Glade/GladeWestCastle" index="0" unique_id=242676106 instance=ExtResource("7_v3fto")]
+[node name="ToGladeCastleEntrance" parent="Subregions/Glade/GladeWestCastle" index="0" unique_id=242676106 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(1675, 320)
 rotation = 1.5707964
 connection_name = "GladeWestCastle -> GladeCastleEntrance"
+connects_to = NodePath("../../GladeCastleEntrance")
 
 [node name="ToCastlePaintings" parent="Subregions/Glade/GladeWestCastle" index="1" unique_id=2048166368 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1654, 308)
@@ -680,7 +897,7 @@ rule = SubResource("Resource_m8hdn")
 [node name="GladeWestBirdBench" parent="Subregions/Glade" index="11" unique_id=759067219 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
 color = Color(0.14901961, 1, 1, 0.41960785)
-polygon = PackedVector2Array(1580, 228, 1610, 228, 1610, 222, 1604, 216, 1604, 210, 1592, 198, 1592, 192, 1580, 180, 1573, 180, 1556, 162, 1543, 162, 1537, 168, 1537, 174, 1525, 186, 1518, 186, 1513, 180, 1476, 180, 1476, 193, 1460, 210, 1327, 210, 1310, 227, 1291, 227, 1291, 235, 1371, 235, 1375, 240, 1412, 240, 1417, 234, 1435, 234, 1440, 228, 1454, 228, 1471, 210, 1490, 210, 1495, 216, 1503, 216, 1504, 229, 1508, 229, 1508, 204, 1502, 209, 1496, 204, 1478, 204, 1489, 193, 1543, 193, 1549, 186, 1567, 186, 1579, 197, 1579, 204, 1584, 209, 1585, 223)
+polygon = PackedVector2Array(1580, 228, 1610, 228, 1610, 222, 1604, 216, 1604, 210, 1592, 198, 1592, 192, 1580, 180, 1573, 180, 1556, 162, 1543, 162, 1537, 168, 1537, 174, 1525, 186, 1518, 186, 1513, 180, 1476, 180, 1476, 193, 1460, 210, 1441, 210, 1437, 204, 1428, 203, 1418, 192, 1393, 191, 1388, 187, 1375, 187, 1369, 192, 1339, 192, 1327, 203, 1327, 210, 1310, 227, 1291, 227, 1291, 235, 1371, 235, 1375, 240, 1412, 240, 1417, 234, 1435, 234, 1440, 228, 1454, 228, 1471, 210, 1490, 210, 1495, 216, 1503, 216, 1504, 229, 1508, 229, 1508, 204, 1502, 209, 1496, 204, 1478, 204, 1489, 193, 1543, 193, 1549, 186, 1567, 186, 1579, 197, 1579, 204, 1584, 209, 1585, 223)
 
 [node name="Checkpoint13;16" parent="Subregions/Glade/GladeWestBirdBench" index="0" unique_id=957278071 instance=ExtResource("4_3a20b")]
 position = Vector2(1534, 185)
@@ -756,7 +973,7 @@ rule = SubResource("Resource_yw2e3")
 [node name="GladeWestBelowBenchAlcove" parent="Subregions/Glade" index="14" unique_id=1113387426 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
 color = Color(1, 0, 0, 0.41960785)
-polygon = PackedVector2Array(1238, 246, 1238, 276, 1281, 276, 1281, 288, 1308, 288, 1335, 258, 1344, 258, 1344, 246)
+polygon = PackedVector2Array(1238, 246, 1238, 276, 1281, 276, 1281, 288, 1308, 288, 1335, 258, 1344, 258, 1344, 246, 1260.9915, 246, 1256, 240, 1249, 240, 1238, 229)
 
 [node name="ToGladeWestOfStart" parent="Subregions/Glade/GladeWestBelowBenchAlcove" index="0" unique_id=1091255693 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 1, 0, 1)
@@ -782,7 +999,7 @@ rule = SubResource("Resource_aosof")
 
 [node name="GladeWestAboveTopMiddleElevator" parent="Subregions/Glade" index="15" unique_id=200110780 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
-color = Color(0, 0, 0.9882353, 0.41960785)
+color = Color(0, 0, 1, 0.41960785)
 polygon = PackedVector2Array(1094, 317, 1094, 354, 1106, 354, 1135, 324, 1142, 324, 1147, 318, 1165, 318, 1172, 312, 1172, 304, 1189, 288, 1213, 288, 1226, 300, 1266, 301, 1266, 288, 1255, 288, 1250, 281, 1250, 276, 1129, 276, 1129, 305, 1119, 317)
 
 [node name="ToGladeWestOfStart" parent="Subregions/Glade/GladeWestAboveTopMiddleElevator" index="0" unique_id=1073748080 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
@@ -791,10 +1008,33 @@ position = Vector2(1266, 300)
 connection_name = "GladeWestAboveTopMiddleElevator -> GladeWestOfStart"
 connects_to = NodePath("../../GladeWestOfStart")
 
+[node name="ToGladeWestElevatorBench" parent="Subregions/Glade/GladeWestAboveTopMiddleElevator" index="1" unique_id=419907706 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 0, 1)
+position = Vector2(1092, 335)
+rotation = 3.1415927
+connection_name = "GladeWestAboveTopMiddleElevator -> GladeWestElevatorBench"
+connects_to = NodePath("../../GladeWestElevatorBench")
+
+[node name="ToGladeWestBelowRailing" parent="Subregions/Glade/GladeWestAboveTopMiddleElevator" index="2" unique_id=1523812521 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0.5019608, 1, 0.5019608, 1)
+position = Vector2(1134, 295)
+rotation = 3.1415927
+connects_to = NodePath("../../GladeWestBelowRailing")
+rule = SubResource("Resource_00o4b")
+
+[node name="ToGladeWestAboveLake" parent="Subregions/Glade/GladeWestAboveTopMiddleElevator" index="3" unique_id=288774021 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "requires rolling into a Wind Blower to change its direction. again, not sure how this will be handed with split roll so for now setting it to just RuleTrue. LOOK AT THIS LATER"
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(1120.0001, 331.00003)
+rotation = 2.3561945
+connection_name = "GladeWestAboveTopMiddleElevator -> GladeWestAboveLake"
+connects_to = NodePath("../../GladeWestAboveLake")
+rule = SubResource("Resource_4tpkb")
+
 [node name="GladeWestBelowRailing" parent="Subregions/Glade" index="16" unique_id=2054850098 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
 color = Color(0.5019608, 1, 0.5019608, 0.41960785)
-polygon = PackedVector2Array(1129, 282, 1129, 295, 1112, 295, 1112, 301, 1069, 301, 1063, 294, 1052, 294, 1052, 300, 1033, 301, 1027, 295, 1008, 294, 998, 306, 984, 306, 979, 312, 944, 312, 944, 294, 950, 294, 954, 300, 980, 300, 984, 296, 984, 276, 991, 270, 1040, 270, 1045, 264, 1045, 258, 1038, 258, 1033, 252, 990, 252, 985, 259, 978, 259, 968, 270, 967, 277, 932, 277, 932, 269, 961, 269, 967, 264, 967, 258, 973, 252, 973, 245, 979, 240, 985, 240, 991, 234, 997, 234, 1004, 226, 1238, 225, 1238, 276, 1141, 276, 1148, 269, 1214, 270, 1219, 264, 1219, 259, 1063, 259, 1045, 277, 1025, 277, 1016, 289, 1051, 288, 1063, 276, 1070, 276, 1076, 269, 1100, 269, 1112, 280, 1112, 287, 1123, 287)
+polygon = PackedVector2Array(1129, 282, 1129, 295, 1112, 295, 1112, 301, 1069, 301, 1063, 294, 1052, 294, 1052, 300, 1033, 301, 1027, 295, 1008, 294, 998, 306, 984, 306, 979, 312, 944, 312, 944, 294, 950, 294, 954, 300, 980, 300, 984, 296, 984, 276, 991, 270, 1040, 270, 1045, 264, 1045, 258, 1038, 258, 1033, 252, 990, 252, 985, 259, 978, 259, 968, 270, 968, 277, 932, 277, 932, 287, 919, 287, 919, 269, 961, 269, 967, 264, 967, 258, 973, 252, 973, 245, 979, 240, 985, 240, 991, 234, 997, 234, 1004, 226, 1238, 225, 1238, 276, 1141, 276, 1148, 269, 1214, 270, 1219, 264, 1219, 259, 1063, 259, 1045, 277, 1025, 277, 1016, 289, 1051, 288, 1063, 276, 1070, 276, 1076, 269, 1100, 269, 1112, 280, 1112, 287, 1123, 287)
 
 [node name="Checkpoint9;15" parent="Subregions/Glade/GladeWestBelowRailing" index="0" unique_id=1109047296 instance=ExtResource("4_3a20b")]
 position = Vector2(1023, 243)
@@ -810,14 +1050,32 @@ location_id = 2006
 
 [node name="ToGladeWestAboveTopMiddleElevator" parent="Subregions/Glade/GladeWestBelowRailing" index="2" unique_id=1642285511 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 0, 1, 1)
-position = Vector2(1132, 288)
+position = Vector2(1134, 283)
 connection_name = "GladeWestBelowRailing -> GladeWestAboveTopMiddleElevator"
 connects_to = NodePath("../../GladeWestAboveTopMiddleElevator")
+
+[node name="ToGladeWestBlueOrb" parent="Subregions/Glade/GladeWestBelowRailing" index="3" unique_id=1500437132 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(919, 271)
+rotation = 3.1415927
+connection_name = "GladeWestBelowRailing -> GladeWestBlueOrb"
+connects_to = NodePath("../../GladeWestBlueOrb")
+rule = SubResource("Resource_d472g")
+
+[node name="ToGladeWestNearBlueOrb" parent="Subregions/Glade/GladeWestBelowRailing" index="4" unique_id=410513827 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(928, 283)
+rotation = 1.5707964
+connection_name = "GladeWestBelowRailing -> GladeWestNearBlueOrb"
+connects_to = NodePath("../../GladeWestNearBlueOrb")
+
+[node name="GladeHorizontalPulleyButton" parent="Subregions/Glade/GladeWestBelowRailing" index="5" unique_id=1182736070 instance=ExtResource("8_q0n7l")]
+position = Vector2(1119, 291)
+event_name = "GladeHorizontalPulleyButton"
 
 [node name="GladeWestAboveBirdBench" parent="Subregions/Glade" index="17" unique_id=552652101 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1261, -344)
 color = Color(0.77254903, 0.25490198, 0.4509804, 0.41960785)
-polygon = PackedVector2Array(1345, 143, 1345, 156, 1339, 161, 1339, 174, 1358, 174, 1364, 180, 1387, 180, 1387, 175, 1395, 175, 1405, 162, 1417, 162, 1417, 174, 1441, 174, 1453, 186, 1476, 186, 1476, 180, 1509, 180, 1514, 175, 1520, 175, 1520, 156, 1514, 149, 1471, 150, 1465, 143, 1441, 144, 1436, 138, 1351, 138)
+polygon = PackedVector2Array(1345, 143, 1345, 156, 1339, 161, 1339, 174, 1358, 174, 1364, 180, 1375, 180, 1375, 187, 1388, 187, 1388, 175, 1395, 175, 1405, 162, 1417, 162, 1417, 174, 1441, 174, 1453, 186, 1476, 186, 1476, 180, 1509, 180, 1514, 175, 1520, 175, 1520, 156, 1514, 149, 1471, 150, 1465, 143, 1441, 144, 1436, 138, 1351, 138)
 
 [node name="ToGladeWestBirdBench" parent="Subregions/Glade/GladeWestAboveBirdBench" index="0" unique_id=2076249878 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 1, 1)
@@ -830,6 +1088,309 @@ position = Vector2(1349, 168)
 texture = ExtResource("6_3a20b")
 location_name = "Glade Quill (12,16)"
 location_id = 2003
+
+[node name="GladeWestElevatorBench" parent="Subregions/Glade" index="18" unique_id=1423607516 instance=ExtResource("2_kv4ac")]
+color = Color(1, 0.5019608, 0, 0.41960785)
+polygon = PackedVector2Array(-319, -13, -319, 34, -288, 34, -281, 41, -197, 41, -188, 47, -151, 47, -162, 58, -162, 70, -150, 70, -145, 75, -145, 82, -125, 82, -125, 77, -114, 77, -114, 70, -132, 70, -137, 64, -155, 64, -132, 41, -78, 41, -71, 34, -71, 28, -66, 23, -47, 23, -42, 28, -43, -14, -97, -14, -102, -8, -114, -8, -132, 10, -137, 10, -143, 16, -155, 15, -155, 10, -167, 10, -167.00003, -9.701202, -167, -27, -192, -27, -197, -21, -217, -21, -221, -27, -298, -27)
+
+[node name="Checkpoint10;13" parent="Subregions/Glade/GladeWestElevatorBench" index="0" unique_id=607425827 instance=ExtResource("4_3a20b")]
+position = Vector2(-125, 29)
+texture = ExtResource("5_v3fto")
+location_name = "Checkpoint (10,13)"
+location_id = 10011
+
+[node name="ToSTART" parent="Subregions/Glade/GladeWestElevatorBench" index="1" unique_id=1428049003 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(-43, 5)
+connection_name = "GladeWestElevatorBench -> START"
+connects_to = NodePath("../../START")
+
+[node name="ToGladeWestAboveTopMiddleElevator" parent="Subregions/Glade/GladeWestElevatorBench" index="2" unique_id=1743806910 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-161, 14)
+rotation = -1.5707964
+connection_name = "GladeWestElevatorBench -> GladeWestAboveTopMiddleElevator"
+connects_to = NodePath("../../GladeWestAboveTopMiddleElevator")
+rule = SubResource("Resource_0jc6j")
+
+[node name="ToGladeWestLakeRight" parent="Subregions/Glade/GladeWestElevatorBench" index="3" unique_id=1317353036 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(-135, 78)
+rotation = 1.5707964
+connection_name = "GladeWestElevatorBench -> GladeWestLake"
+connects_to = NodePath("../../GladeWestLake")
+
+[node name="ToGladeWestAboveLake" parent="Subregions/Glade/GladeWestElevatorBench" index="4" unique_id=1417946670 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(-319, 29)
+rotation = 3.1415927
+connection_name = "GladeWestElevatorBench -> GladeWestAboveLake"
+connects_to = NodePath("../../GladeWestAboveLake")
+rule = SubResource("Resource_jovf2")
+
+[node name="GladeWestNearBlueOrb" parent="Subregions/Glade" index="19" unique_id=1245395253 instance=ExtResource("2_kv4ac")]
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-390, -57, -329, -57, -324, -52, -317, -52, -317, -20, -328, -20, -323, -14, -319, -14, -319, -1, -378, -1, -396, -20, -414, -20, -414, -39, -402, -51, -395, -51)
+uv = PackedVector2Array(-390, -57, -329, -57, -324, -52, -317, -52, -317, -20, -328, -20, -323, -14, -319, -14, -319, -1, -378, -1, -396, -20, -414, -20, -414, -39, -402, -51, -395, -51)
+
+[node name="Checkpoint8;14" parent="Subregions/Glade/GladeWestNearBlueOrb" index="0" unique_id=644466422 instance=ExtResource("4_3a20b")]
+position = Vector2(-407, -28)
+texture = ExtResource("5_v3fto")
+location_name = "Checkpoint (8,14)"
+location_id = 10073
+
+[node name="ToGladeWestBelowRailing" parent="Subregions/Glade/GladeWestNearBlueOrb" index="1" unique_id=297199554 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "Ability: Soul Bond can be skipped with moderately tight timing"
+self_modulate = Color(0.5019608, 1, 0.5019608, 1)
+position = Vector2(-317, -39)
+connection_name = "GladeWestNearBlueOrb -> GladeWestBelowRailing"
+connects_to = NodePath("../../GladeWestBelowRailing")
+rule = SubResource("Resource_gfsue")
+
+[node name="Label" type="Label" parent="Subregions/Glade/GladeWestNearBlueOrb/ToGladeWestBelowRailing" index="0" unique_id=106613500]
+offset_left = -3.0
+offset_top = -13.0
+offset_right = 37.0
+offset_bottom = 10.0
+text = "!"
+
+[node name="ToGladeWestAboveLake" parent="Subregions/Glade/GladeWestNearBlueOrb" index="2" unique_id=1894347089 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(-344, 0)
+rotation = 1.5707964
+connection_name = "GladeWestNearBlueOrb -> GladeWestAboveLake"
+connects_to = NodePath("../../GladeWestAboveLake")
+
+[node name="GladeWestBlueOrb" parent="Subregions/Glade" index="20" unique_id=609355296 instance=ExtResource("2_kv4ac")]
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-643, -32, -618, -32, -606, -20, -541, -20, -535, -26, -522, -26, -517, -32, -455, -32, -426, -62, -408, -62, -402, -67, -389.8424, -66.99999, -390, -57, -342, -57, -342, -75, -404, -75, -412, -68, -432, -68, -437, -62, -457, -62, -462, -68, -475, -68, -480, -74, -594, -74, -618, -50, -636, -50, -642, -45)
+
+[node name="Glade Blue Orb" parent="Subregions/Glade/GladeWestBlueOrb" index="0" unique_id=1398073707 instance=ExtResource("4_3a20b")]
+editor_description = "REQUIRES ROLLING BUT DOESNT REQUIRE BONKING OR BREAKING WALLS. LOOK AT THIS LATER WHEN SPLIT ROLL IMPLEMENTATION IS FINALIZED.
+  also this is doable without rolling at all by just floating over the wind blower"
+position = Vector2(-631, -37)
+texture = SubResource("AtlasTexture_oym3q")
+location_name = "Glade Blue Orb (6,14) "
+location_id = 3005
+rule = SubResource("Resource_mwtsn")
+
+[node name="GladeWestLake" parent="Subregions/Glade" index="21" unique_id=518692099 instance=ExtResource("2_kv4ac")]
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-203, 82, -203, 94, -193, 94, -193, 100, -180, 113, -150, 113, -145, 107, -138, 107, -138, 113, -89, 113, -89, 107, -79, 107, -79, 99, -89, 99, -89, 95, -71, 95, -71, 75, -85, 75, -89, 70, -89, 63, -95, 58, -109, 58, -114, 64, -114, 77, -103, 77, -102, 83, -107, 87, -120, 87, -125, 82, -132, 82, -132, 94, -125, 94, -119, 100, -113, 100, -108, 106, -132, 106, -143, 94, -173, 94, -185, 82)
+uv = PackedVector2Array(245, -28.5)
+
+[node name="ToGladeWestElevatorBench" parent="Subregions/Glade/GladeWestLake" index="0" unique_id=375273035 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 0, 1)
+position = Vector2(-128, 92)
+rotation = -1.5707964
+connection_name = "GladeWestLake -> GladeWestElevatorBench"
+connects_to = NodePath("../../GladeWestElevatorBench")
+rule = SubResource("Resource_yrpvg")
+
+[node name="ToGladeWestBelowStartLeft" parent="Subregions/Glade/GladeWestLake" index="1" unique_id=1913866229 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "can be done without box crabs with a well timed coyote jump"
+self_modulate = Color(1, 0.5019608, 0.5019608, 1)
+position = Vector2(-72, 80)
+connection_name = "GladeWestLake -> GladeWestBelowStartLeft"
+connects_to = NodePath("../../GladeWestBelowStartLeft")
+rule = SubResource("Resource_1clhn")
+
+[node name="Label" type="Label" parent="Subregions/Glade/GladeWestLake/ToGladeWestBelowStartLeft" index="0" unique_id=1645669391]
+offset_left = -4.0
+offset_top = -12.0
+offset_right = 36.0
+offset_bottom = 11.0
+text = "!"
+
+[node name="ToWaterWorksEntrance" parent="Subregions/Glade/GladeWestLake" index="2" unique_id=1834594581 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 1, 1)
+position = Vector2(-205, 91)
+rotation = 3.1415927
+connection_name = "GladeWestLake -> WaterworksEntrance"
+connects_to = NodePath("../../../Waterworks/WaterworksEntrance")
+rule = SubResource("Resource_f7gos")
+
+[node name="GladeWestBelowStartLeft" parent="Subregions/Glade" index="22" unique_id=963688603 instance=ExtResource("2_kv4ac")]
+color = Color(1, 0.5019608, 0.5019608, 0.41960785)
+polygon = PackedVector2Array(-79, 99, -79, 113, -71, 113, -71, 107, -18, 107, -18, 99, -23, 99, -23, 64, -30, 64, -35, 69, -73, 70, -73, 75, -71, 75, -71, 82, -65, 82, -65, 76, -53, 76, -30, 100)
+
+[node name="GladeBelowStartButton" parent="Subregions/Glade/GladeWestBelowStartLeft" index="0" unique_id=1906719610 instance=ExtResource("8_q0n7l")]
+position = Vector2(-71, 106)
+event_name = "GladeBelowStartButton"
+
+[node name="ToGladeWestLake" parent="Subregions/Glade/GladeWestBelowStartLeft" index="1" unique_id=449427831 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(-69, 93)
+rotation = 3.1415927
+connection_name = "GladeWestBelowStartLeft -> GladeWestLake"
+connects_to = NodePath("../../GladeWestLake")
+
+[node name="ToGladeWestBelowStartMiddle" parent="Subregions/Glade/GladeWestBelowStartLeft" index="2" unique_id=1753837485 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "requires a slide jump"
+modulate = Color(1, 1, 0, 1)
+position = Vector2(-22, 71)
+connection_name = "GladeWestBelowStartLeft -> GladeWestBelowStartMiddle"
+connects_to = NodePath("../../GladeWestBelowStartMiddle")
+
+[node name="GladeWestBelowStartMiddle" parent="Subregions/Glade" index="23" unique_id=1095467082 instance=ExtResource("2_kv4ac")]
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-23, 64, -23, 77, -12, 77, 11, 99, -18, 99, -18, 107, 19, 107, 19, 95, 42, 95, 42, 107, 73, 107, 73, 64, 36, 64, 30, 70, 30, 76, 25, 81, 25, 75, 20, 70, 20, 64, 12, 64, 12, 69, 7, 64, -6, 64, -11, 69, -17, 69, -17, 64)
+
+[node name="Checkpoint11;12" parent="Subregions/Glade/GladeWestBelowStartMiddle" index="0" unique_id=1317207838 instance=ExtResource("4_3a20b")]
+position = Vector2(30, 87)
+texture = ExtResource("5_v3fto")
+location_name = "Checkpoint (11,12)"
+location_id = 10077
+
+[node name="ToGladeWestBelowStartLeft" parent="Subregions/Glade/GladeWestBelowStartMiddle" index="1" unique_id=258164603 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 0.5019608, 1)
+position = Vector2(-18, 80)
+rotation = 3.1415927
+connection_name = "GladeWestBelowStartMiddle -> GladeWestBelowStartLeft"
+connects_to = NodePath("../../GladeWestBelowStartLeft")
+
+[node name="ToGladeWestBelowStartRight" parent="Subregions/Glade/GladeWestBelowStartMiddle" index="2" unique_id=1791853650 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(70, 75)
+connection_name = "GladeWestBelowStartMiddle -> GladeWestBelowStartRight"
+connects_to = NodePath("../../GladeWestBelowStartRight")
+rule = SubResource("Resource_lyfs4")
+
+[node name="GladeWestBelowStartRight" parent="Subregions/Glade" index="24" unique_id=1960735586 instance=ExtResource("2_kv4ac")]
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(73, 64, 73, 95, 83, 95, 83, 107, 109, 107, 109, 100, 102, 100, 79, 76, 79, 70)
+
+[node name="ToGladeWestBelowStartMiddle" parent="Subregions/Glade/GladeWestBelowStartRight" index="0" unique_id=1834181682 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(71, 90)
+rotation = 3.1415927
+connection_name = "GladeWestBelowStartRight -> GladeWestBelowStartMiddle"
+connects_to = NodePath("../../GladeWestBelowStartMiddle")
+rule = SubResource("Resource_ndomm")
+
+[node name="ToGladeWestWarehouse" parent="Subregions/Glade/GladeWestBelowStartRight" index="1" unique_id=1294349267 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "can be done without box crabs with a coyote jump"
+modulate = Color(0.5019608, 0, 1, 1)
+position = Vector2(88, 83)
+connection_name = "GladeWestBelowStartRight -> GladeWestWarehouse"
+connects_to = NodePath("../../GladeWestWarehouse")
+rule = SubResource("Resource_k5fb1")
+
+[node name="GladeWestWarehouse" parent="Subregions/Glade" index="25" unique_id=857036747 instance=ExtResource("2_kv4ac")]
+color = Color(0.5019608, 0, 1, 0.41960785)
+polygon = PackedVector2Array(97, 94, 90, 87, 90, 76, 96, 70, 121, 70, 126, 64, 139, 64, 145, 70, 145, 76, 151, 82, 151, 88, 161, 99, 175, 99, 180, 105, 222, 105, 228, 99, 241, 99, 245, 95, 245, 87, 240, 83, 229, 83, 229, 89, 198, 89, 198, 76, 162, 76, 162, 70, 168, 64, 193, 64, 193, 69, 276, 69, 281, 76, 312, 76, 329, 93, 341, 93, 341, 107, 239, 107, 235, 113, 162, 113, 132, 82, 132, 76, 115, 76, 115, 82, 103, 82, 103, 89, 97, 89)
+
+[node name="GladeWarehouseButton" parent="Subregions/Glade/GladeWestWarehouse" index="0" unique_id=2055308438 instance=ExtResource("8_q0n7l")]
+position = Vector2(323, 99)
+event_name = "GladeWarehouseButton"
+
+[node name="ToGladeCastleEntrance" parent="Subregions/Glade/GladeWestWarehouse" index="1" unique_id=1618572424 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(341, 94)
+connection_name = "GladeWestWarehouse -> GladeCastleEntrance"
+connects_to = NodePath("../../GladeCastleEntrance")
+rule = SubResource("Resource_m310b")
+
+[node name="ToGladeWestBelowStartRight" parent="Subregions/Glade/GladeWestWarehouse" index="2" unique_id=1788912220 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(97, 95)
+rotation = 1.5707964
+connection_name = "GladeWestWarehouse -> GladeWestBelowStartRight"
+connects_to = NodePath("../../GladeWestBelowStartRight")
+
+[node name="Quill12;12" parent="Subregions/Glade/GladeWestWarehouse" index="3" unique_id=1153946543 instance=ExtResource("4_3a20b")]
+editor_description = "uses a roll bonk in one of the obtain methods. look at this again when how split roll is implemented is decided upon"
+position = Vector2(168, 70)
+texture = ExtResource("6_3a20b")
+location_name = "Glade Quill (12,12)"
+location_id = 2002
+rule = SubResource("Resource_k5dmd")
+
+[node name="GladeWestAboveLake" parent="Subregions/Glade" index="26" unique_id=603985526 instance=ExtResource("2_kv4ac")]
+color = Color(1, 0, 0.5019608, 0.41960785)
+polygon = PackedVector2Array(-247, 82, -198, 82, -209, 70, -234, 70, -240, 64, -240, 64, -288, 64, -293, 58, -306, 58, -318, 70, -324, 70, -329, 64, -348, 64, -384, 28, -407, 28, -396, 16, -384, 16, -367, 34, -319, 34, -319, -1, -367, -1, -367, 5, -372, 10, -402, 10, -415, 22, -415, 35, -384, 35, -348, 71, -342, 71, -342, 77, -311, 77, -306, 71, -252, 71, -247, 76)
+
+[node name="GladeWestBenchButton" parent="Subregions/Glade/GladeWestAboveLake" index="0" unique_id=441423207 instance=ExtResource("8_q0n7l")]
+position = Vector2(-407, 26)
+event_name = "GladeWestBenchButton"
+
+[node name="ToGladeWestNearBlueOrb" parent="Subregions/Glade/GladeWestAboveLake" index="1" unique_id=74464019 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(-361, 0)
+rotation = -1.5707964
+connection_name = "GladeWestAboveLake -> GladeWestNearBlueOrb"
+connects_to = NodePath("../../GladeWestNearBlueOrb")
+rule = SubResource("Resource_g4mkl")
+
+[node name="ToGladeWestElevatorBench" parent="Subregions/Glade/GladeWestAboveLake" index="2" unique_id=2063695191 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 0, 1)
+position = Vector2(-316, 14)
+connection_name = "GladeWestAboveLake -> GladeWestElevatorBench"
+connects_to = NodePath("../../GladeWestElevatorBench")
+
+[node name="ToWaterworksEntrance" parent="Subregions/Glade/GladeWestAboveLake" index="3" unique_id=1329222796 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "requires a nontrivial jump, as well as box crabs to still be there even if you dont have the item.   if this jump is excluded then this is doable with Pulley or Box Crabs or Ability: Self Infusion"
+modulate = Color(1, 0.5019608, 1, 1)
+position = Vector2(-272, 75)
+rotation = 1.5707964
+connection_name = "GladeWestAboveLake -> WaterworksEntrance"
+connects_to = NodePath("../../../Waterworks/WaterworksEntrance")
+
+[node name="ToGladeWestBeforeWaterworks" parent="Subregions/Glade/GladeWestAboveLake" index="4" unique_id=606244294 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0.2509804, 1, 0.5019608, 1)
+position = Vector2(-351, 77)
+rotation = 1.5707964
+connection_name = "GladeWestAboveLake -> GladeWestBeforeWaterworks"
+connects_to = NodePath("../../GladeWestBeforeWaterworks")
+rule = SubResource("Resource_sqd43")
+
+[node name="GladeWestSwampTunnel" parent="Subregions/Glade" index="27" unique_id=1642066670 instance=ExtResource("2_kv4ac")]
+color = Color(1, 1, 0.5019608, 0.41960785)
+polygon = PackedVector2Array(-454, 124, -454, 131, -409, 131, -409, 136, -402, 136, -397, 141, -397, 147, -391, 153, -391.00003, 135.82773, -391, 124)
+
+[node name="ToWaterworksEntrance" parent="Subregions/Glade/GladeWestSwampTunnel" index="0" unique_id=793729950 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 1, 1)
+position = Vector2(-398, 142)
+rotation = 0.7853982
+connection_name = "GladeWestSwampTunnel -> WaterworksEntrance"
+connects_to = NodePath("../../../Waterworks/WaterworksEntrance")
+
+[node name="ToGladeWestBeforeWaterworks" parent="Subregions/Glade/GladeWestSwampTunnel" index="1" unique_id=1466987296 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "also doable with a tight slide jump + pulleys"
+modulate = Color(0.2509804, 1, 0.5019608, 1)
+position = Vector2(-388, 130)
+connection_name = "GladeWestSwampTunnel -> GladeWestBeforeWaterworks"
+connects_to = NodePath("../../GladeWestBeforeWaterworks")
+rule = SubResource("Resource_tdocv")
+
+[node name="GladeWestBeforeWaterworks" parent="Subregions/Glade" index="28" unique_id=1155218520 instance=ExtResource("2_kv4ac")]
+editor_description = "if box crabs are made to disappear entirely without the item, instead of unmoveable, this will have to be split into two regions."
+position = Vector2(17, -12)
+color = Color(0.2509804, 1, 0.5019608, 0.41960785)
+polygon = PackedVector2Array(-408, 166, -353, 166, -358, 161, -358, 155, -347, 155, -347, 166, -323, 166, -328, 160, -340, 160, -340, 154, -322, 136, -322, 112, -334, 100, -341, 100, -347, 94, -352, 94, -352, 89, -359, 89, -359, 100, -371, 100, -389, 82, -407, 82, -413, 88, -413, 95, -419, 100, -419, 125, -425, 130, -425, 136, -408, 136)
+
+[node name="Checkpoint8;12" parent="Subregions/Glade/GladeWestBeforeWaterworks" index="0" unique_id=1984576310 instance=ExtResource("4_3a20b")]
+position = Vector2(-383, 112)
+texture = ExtResource("5_v3fto")
+location_name = "Checkpoint (8,12)"
+location_id = 10010
+
+[node name="ToGladeWestAboveLake" parent="Subregions/Glade/GladeWestBeforeWaterworks" index="1" unique_id=1960761089 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(-341, 91)
+rotation = -1.5707964
+connects_to = NodePath("../../GladeWestAboveLake")
+
+[node name="ToGladeWestSwampTunnel" parent="Subregions/Glade/GladeWestBeforeWaterworks" index="2" unique_id=1499239416 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 1, 0.5019608, 1)
+position = Vector2(-417, 130)
+rotation = 1.5707964
+connection_name = "GladeWestBeforeWaterworks -> GladeWestSwampTunnel"
+connects_to = NodePath("../../GladeWestSwampTunnel")
+
+[node name="ToWaterworksEntrance" parent="Subregions/Glade/GladeWestBeforeWaterworks" index="3" unique_id=238571276 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0.5019608, 1, 1)
+position = Vector2(-364, 165)
+rotation = 1.5707964
+connection_name = "GladeWestBeforeWaterworks -> WaterworksEntrance"
+connects_to = NodePath("../../../Waterworks/WaterworksEntrance")
 
 [node name="Castle" type="Node2D" parent="Subregions" index="1" unique_id=74411671]
 position = Vector2(1860, 242)
@@ -1212,7 +1773,7 @@ rule = SubResource("Resource_xs3j2")
 [node name="CastleSpireSternumLeft" parent="Subregions/Castle" index="11" unique_id=87367965 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1860, -242)
 color = Color(1, 0, 0.18431373, 0.41960785)
-polygon = PackedVector2Array(1668, 78, 1668, 90, 1725, 90, 1752, 119, 1782, 120, 1782, 128, 1773, 138, 1746, 137, 1746, 143, 1849, 143, 1848, 75, 1757, 75, 1758, 101, 1743, 101, 1727, 84, 1701, 84, 1696, 78)
+polygon = PackedVector2Array(1668, 78, 1668, 90, 1725, 90, 1752, 119, 1782, 120, 1782, 128, 1773, 138, 1746, 137, 1746, 143, 1861, 143, 1861, 126, 1849, 126, 1848, 75, 1757, 75, 1758, 101, 1743, 101, 1727, 84, 1701, 84, 1696, 78)
 metadata/_edit_lock_ = true
 
 [node name="ToCastleSpirePostGreenhouse" parent="Subregions/Castle/CastleSpireSternumLeft" index="0" unique_id=2129453567 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
@@ -1240,7 +1801,7 @@ rule = SubResource("Resource_ta4lk")
 
 [node name="ToCastleSpireSternumRight" parent="Subregions/Castle/CastleSpireSternumLeft" index="3" unique_id=730219258 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0.972549, 0.48235294, 0.2627451, 1)
-position = Vector2(1838, 132)
+position = Vector2(1853, 134)
 connection_name = "CastleSpireSternumLeft -> CastleSpireSternumRight"
 connects_to = NodePath("../../CastleSpireSternumRight")
 rule = SubResource("Resource_xsutu")
@@ -1281,7 +1842,7 @@ rule = SubResource("Resource_5u6qc")
 [node name="CastleSpireOrb" parent="Subregions/Castle" index="13" unique_id=841940354 instance=ExtResource("2_kv4ac")]
 position = Vector2(-1860, -242)
 color = Color(1, 1, 1, 0.41960785)
-polygon = PackedVector2Array(1848, 75, 1873, 75, 1873, 143, 1849, 143)
+polygon = PackedVector2Array(1848, 75, 1873, 75, 1873, 126, 1849, 126)
 metadata/_edit_lock_ = true
 
 [node name="Glade Yellow Orb" parent="Subregions/Castle/CastleSpireOrb" index="0" unique_id=1975303881 instance=ExtResource("4_3a20b")]
@@ -1292,7 +1853,7 @@ location_id = 3305
 
 [node name="ToCastleSpireSternumRight" parent="Subregions/Castle/CastleSpireOrb" index="1" unique_id=1304934357 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0.9529412, 0.48235294, 0.2627451, 1)
-position = Vector2(1864, 85)
+position = Vector2(1873, 91)
 connection_name = "CastleSpireOrb -> CastleSpireSternumRight"
 connects_to = NodePath("../../CastleSpireSternumRight")
 rule = SubResource("Resource_33a8q")
@@ -1335,7 +1896,7 @@ editor_description = "this region's only purpose is for roomsanity. if roomsanit
 or if this region becomes a potential start location for some reason (in which case it needs outgoing connections)"
 position = Vector2(-1860, -242)
 color = Color(0.972549, 0.48235294, 0.2627451, 0.41960785)
-polygon = PackedVector2Array(1873, 74, 1873, 143, 1977, 143, 1973, 137, 1953, 137, 1944, 127, 1944, 119, 2016, 120, 2025, 106, 2035, 107, 2035, 89, 2027, 84, 1998, 84, 1998, 104, 1994, 108, 1971, 108, 1967, 101, 1942, 101, 1938, 98, 1937, 69, 1873, 68)
+polygon = PackedVector2Array(1873, 75, 1873, 126, 1861, 126, 1861, 143, 1977, 143, 1973, 137, 1953, 137, 1944, 127, 1944, 119, 2016, 120, 2025, 106, 2035, 107, 2035, 89, 2027, 84, 1998, 84, 1998, 104, 1994, 108, 1971, 108, 1967, 101, 1942, 101, 1938, 98, 1937, 74)
 metadata/_edit_lock_ = true
 
 [node name="Sky Ruins" type="Node2D" parent="Subregions" index="2" unique_id=1082381228]
@@ -1388,3 +1949,58 @@ scale = Vector2(-1, -1)
 connection_name = "SkyRuinsEntrance -> GladeEastCastleQuill"
 connects_to = NodePath("../../../Glade/GladeEastCastleQuill")
 rule = SubResource("Resource_i7rp7")
+
+[node name="Waterworks" type="Node2D" parent="Subregions" index="3" unique_id=444330334]
+position = Vector2(1172, 560)
+metadata/_edit_lock_ = true
+
+[node name="WaterworksEntrance" parent="Subregions/Waterworks" index="0" unique_id=1742545166 instance=ExtResource("2_kv4ac")]
+position = Vector2(-1172, -560)
+color = Color(1, 0.5019608, 1, 0.41960785)
+polygon = PackedVector2Array(1117, 480, 1117, 504, 1069.1993, 504.00003, 1027, 504, 1009, 486, 1003, 486, 992, 498, 967, 498, 955, 511, 944, 511, 944, 517, 907, 517, 901, 511, 870, 511, 870, 498, 961, 498, 967, 492, 986, 492, 991, 485, 997, 485, 997, 479, 992, 475, 985, 475, 967, 456, 967, 437, 973, 431, 980, 431, 985, 426, 1058, 426, 1058, 445, 1002, 445, 997, 439, 986, 439, 986, 444, 975, 455, 980, 455, 990, 467, 1009, 467, 1014, 473, 1045, 473, 1051, 480, 1085.3044, 480.00003)
+
+[node name="ToGladeWestLake" parent="Subregions/Waterworks/WaterworksEntrance" index="0" unique_id=981148065 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "can also be crossed with a tight float slide jump off of the small slope"
+position = Vector2(1005, 436)
+connection_name = "WaterworksEntrance -> GladeWestLake"
+connects_to = NodePath("../../../Glade/GladeWestLake")
+rule = SubResource("Resource_2eugp")
+
+[node name="Label" type="Label" parent="Subregions/Waterworks/WaterworksEntrance/ToGladeWestLake" index="0" unique_id=1520040572]
+modulate = Color(1, 0, 0, 1)
+offset_left = -5.0
+offset_top = -12.0
+offset_right = 35.0
+offset_bottom = 11.0
+text = "!"
+
+[node name="ToGladeWestAboveLake" parent="Subregions/Waterworks/WaterworksEntrance" index="1" unique_id=1947123008 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(1022, 429)
+rotation = -1.5707964
+connection_name = "WaterworksEntrance -> GladeWestAboveLake"
+connects_to = NodePath("../../../Glade/GladeWestAboveLake")
+rule = SubResource("Resource_6k4i1")
+
+[node name="Checkpoint9;11" parent="Subregions/Waterworks/WaterworksEntrance" index="2" unique_id=884119807 instance=ExtResource("4_3a20b")]
+position = Vector2(1033, 495)
+texture = ExtResource("5_v3fto")
+location_name = "Checkpoint (9,11)"
+location_id = 10012
+
+[node name="ToGladeWestSwampTunnel" parent="Subregions/Waterworks/WaterworksEntrance" index="3" unique_id=1755560339 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 1, 0.5019608, 1)
+position = Vector2(877.99994, 503.99997)
+rotation = 3.9269907
+connection_name = "WaterworksEntrance -> GladeWestSwampTunnel"
+connects_to = NodePath("../../../Glade/GladeWestSwampTunnel")
+rule = SubResource("Resource_rywte")
+
+[node name="ToGladeWestBeforeWaterworks" parent="Subregions/Waterworks/WaterworksEntrance" index="4" unique_id=1261720681 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "this connection is completely redundant because if you can do this, you can also just come in from the top"
+modulate = Color(0.2509804, 1, 0.5019608, 1)
+position = Vector2(899, 498)
+rotation = -1.5707964
+connection_name = "WaterworksEntrance -> GladeWestBeforeWaterworks"
+connects_to = NodePath("../../../Glade/GladeWestBeforeWaterworks")
+rule = SubResource("Resource_qkfo2")
