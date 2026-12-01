@@ -20,6 +20,8 @@
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="18_eiqr5"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="19_eiqr5"]
 [ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="19_mdm1d"]
+[ext_resource type="Resource" uid="uid://bx7vv7ky84jmh" path="res://rules/rule_false.tres" id="19_eiqr5"]
+
 
 [sub_resource type="Resource" id="Resource_tc83x"]
 script = ExtResource("9_o4lsl")
@@ -632,6 +634,11 @@ metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 script = ExtResource("9_o4lsl")
 item = "Directional Blocks"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_4slts"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Earth Emblem", "Sea Emblem", "Sky Emblem", "Crown Emblem"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")

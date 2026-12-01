@@ -106,7 +106,7 @@ func compress_rule(rule: RuleBase) -> Array[String]:
 	else:
 		used_rule_ids.append(rule.get_instance_id())
 	
-	if rule is RuleTrue: return []
+	if rule is RuleTrue or rule is RuleFalse: return []
 	
 	var r: Array[String] = []
 	

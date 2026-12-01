@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="RuleFalse" format=3 uid="uid://bx7vv7ky84jmh"]
+
+[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="1_mst1s"]
+[ext_resource type="Script" uid="uid://b3502d78ya608" path="res://rules/rule_false.gd" id="2_kbl53"]
+
+[resource]
+script = ExtResource("2_kbl53")
+metadata/_custom_type_script = "uid://b3502d78ya608"
