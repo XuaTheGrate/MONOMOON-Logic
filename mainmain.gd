@@ -87,7 +87,7 @@ func verify() -> bool:
 		for child in region.get_children():
 			if child is LogicalBase:
 				if child.todo:
-					push_error("TODO: %s" % child.get_path())
+					push_error("%s: TODO '%s'" % [child.get_path(), child.editor_description if child.editor_description else "No reason provided."])
 					continue
 				
 				if child.rule.strip_edges().is_empty():
