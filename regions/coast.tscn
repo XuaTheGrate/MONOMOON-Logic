@@ -719,6 +719,12 @@ position = Vector2(96, 540)
 connects_to = "SeaCavePrePillars"
 rule = "SeaCaveBottomPillarWall"
 
+[node name="ToElevatorSeaCaveFloor" parent="SeaCaveElevator" unique_id=881546624 instance=ExtResource("7_gqd0c")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(-5, 543)
+connects_to = "ElevatorSeaCaveFloor"
+rule = "True"
+
 [node name="SeaCaveTop" parent="." unique_id=88575614 instance=ExtResource("2_j6dh7")]
 color = Color(0, 0, 1, 0.41960785)
 polygon = PackedVector2Array(-73, 479, -79, 473, -86, 473, -86, 460, -79, 460, -74, 455, -42, 455, -37, 449, -31, 449, -25, 442, 18, 442, 23, 448, 30, 448, 40, 459, 47, 459, 51, 465, 66, 465, 70, 461, 70, 454, 82, 441, 103, 441, 108, 447, 113, 447, 120, 442, 120, 479, 22, 479, 17, 485, -13, 485, -24, 473, -42, 473, -48, 467, -77, 467, -73, 471)

@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://b6r42qxsh00te"]
+
+[ext_resource type="Texture2D" uid="uid://2i5xm5er5crf" path="res://elevator.png" id="1_1uj0q"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="2_qghqp"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="3_0810f"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="3_wso85"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="4_0810f"]
+[ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="5_y07yh"]
+
+[node name="Elevator" type="Node2D" unique_id=79171800]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=603222116]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_1uj0q")
+
+[node name="ElevatorSeaCaveFloor" parent="." unique_id=1025167529 instance=ExtResource("2_qghqp")]
+position = Vector2(2, 36)
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(57, 966, 57, 1003, 93, 1003, 93, 966)
+
+[node name="ToSeaCaveElevator" parent="ElevatorSeaCaveFloor" unique_id=1020294716 instance=ExtResource("3_0810f")]
+position = Vector2(73, 996)
+connects_to = "SeaCaveElevator"
+rule = "True"
+
+[node name="ToElevatorSwampFloor" parent="ElevatorSeaCaveFloor" unique_id=1286877214 instance=ExtResource("3_0810f")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(100, 957)
+rotation = -1.5707964
+connects_to = "ElevatorSwampFloor"
+rule = "ElevatorButtons"
+
+[node name="ElevatorSwampFloor" parent="." unique_id=81644889 instance=ExtResource("2_qghqp")]
+position = Vector2(0, 25)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(12, 656, 12, 686, 92, 686, 92, 656)
+
+[node name="ElevatorButtons" parent="ElevatorSwampFloor" unique_id=660489408 instance=ExtResource("3_wso85")]
+position = Vector2(35, 672)
+rule = "True"
+
+[node name="ElevatorSecretFloorButton" parent="ElevatorSwampFloor" unique_id=1148778749 instance=ExtResource("3_wso85")]
+position = Vector2(60, 672)
+rule = "ElevatorButtons"
+
+[node name="ToSwampElevator" parent="ElevatorSwampFloor" unique_id=1394997941 instance=ExtResource("3_0810f")]
+modulate = Color(0.49803922, 0.49803922, 1, 1)
+position = Vector2(20, 676)
+connects_to = "SwampElevator"
+rule = "True"
+
+[node name="ToElevatorGladeFloor" parent="ElevatorSwampFloor" unique_id=143942094 instance=ExtResource("3_0810f")]
+modulate = Color(0.24705882, 0, 1, 1)
+position = Vector2(101, 649)
+rotation = -1.5707964
+connects_to = "ElevatorGladeFloor"
+rule = "ElevatorButtons"
+
+[node name="ToElevatorSeaCaveFloor" parent="ElevatorSwampFloor" unique_id=1332079766 instance=ExtResource("3_0810f")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(101, 696)
+rotation = 1.5707964
+connects_to = "ElevatorSeaCaveFloor"
+rule = "ElevatorButtons"
+
+[node name="ElevatorGladeFloor" parent="." unique_id=2118321614 instance=ExtResource("2_qghqp")]
+position = Vector2(3, 10)
+color = Color(0.24705882, 0, 1, 0.41960785)
+polygon = PackedVector2Array(63, 264, 63, 301, 92, 301, 92, 264)
+
+[node name="ToGladeWestElevatorBench" parent="ElevatorGladeFloor" unique_id=1843825205 instance=ExtResource("3_0810f")]
+modulate = Color(1, 0.5019608, 0, 1)
+position = Vector2(73, 294)
+connects_to = "GladeWestElevatorBench"
+rule = "True"
+
+[node name="ToElevatorSkyDragonFloor" parent="ElevatorGladeFloor" unique_id=1415834663 instance=ExtResource("3_0810f")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(99, 254)
+rotation = -1.5707964
+connects_to = "ElevatorSkyDragonFloor"
+rule = "ElevatorButtons"
+
+[node name="ToElevatorSwampFloor" parent="ElevatorGladeFloor" unique_id=1240031890 instance=ExtResource("3_0810f")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(99, 312)
+rotation = 1.5707964
+connects_to = "ElevatorSwampFloor"
+rule = "ElevatorButtons"
+
+[node name="ElevatorSkyDragonFloor" parent="." unique_id=1753699993 instance=ExtResource("2_qghqp")]
+position = Vector2(3, 3)
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(63, 75, 62, 111, 92, 111, 92, 75)
+
+[node name="ToGladeWestTopElevator" parent="ElevatorSkyDragonFloor" unique_id=600899033 instance=ExtResource("3_0810f")]
+modulate = Color(1, 0, 1, 1)
+position = Vector2(74, 101)
+connects_to = "GladeWestTopElevator"
+rule = "True"
+
+[node name="ToElevatorSecretFloor" parent="ElevatorSkyDragonFloor" unique_id=421372853 instance=ExtResource("3_0810f")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(98, 72)
+rotation = -1.5707964
+connects_to = "ElevatorSecretFloor"
+rule = "ElevatorSecretFloorButton"
+
+[node name="ToElevatorGladeFloor" parent="ElevatorSkyDragonFloor" unique_id=687651686 instance=ExtResource("3_0810f")]
+modulate = Color(0.24705882, 0, 1, 1)
+position = Vector2(97, 121)
+rotation = 1.5707964
+connects_to = "ElevatorGladeFloor"
+rule = "True"
+
+[node name="ElevatorSecretFloor" parent="." unique_id=1139069749 instance=ExtResource("2_qghqp")]
+position = Vector2(2, 0)
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(52, 6, 52, 18, 63, 18, 63, 42, 92, 42, 92, 6)
+
+[node name="Elevator Golden Quill" parent="ElevatorSecretFloor" unique_id=1991404265 instance=ExtResource("4_0810f")]
+position = Vector2(57, 12)
+texture = ExtResource("5_y07yh")
+location_name = "Elevator Golden Quill"
+location_id = 4002
+rule = "AbilitySelfInfusion"
+
+[node name="ToElevatorSkyDragonFloor" parent="ElevatorSecretFloor" unique_id=1181317305 instance=ExtResource("3_0810f")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(99, 50)
+rotation = 1.5707964
+connects_to = "ElevatorSkyDragonFloor"
+rule = "True"
