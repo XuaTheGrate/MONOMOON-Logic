@@ -374,6 +374,18 @@ rule = "Pulleys"
 color = Color(0.7490196, 1, 0, 0.41960785)
 polygon = PackedVector2Array(119, 112, 119, 136, 126, 136, 126, 130, 136, 130, 136, 137, 156, 137, 161, 131, 178, 131, 178, 111, 167, 111, 155, 123, 126, 123, 126, 112)
 
+[node name="ToSwampAboveWheel" parent="WaterworksExit" unique_id=1544455298 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0.49803922, 1)
+position = Vector2(171.03366, 121.906784)
+connects_to = "SwampAboveWheel"
+rule = "True"
+
+[node name="WaterworksExitButton" parent="WaterworksExit" unique_id=755028625 instance=ExtResource("10_cjqmw")]
+position = Vector2(131, 125)
+scale = Vector2(0.5, 0.5)
+rule = "True
+"
+
 [node name="WaterworksBasin" parent="." unique_id=146249320 instance=ExtResource("1_ak1o5")]
 color = Color(1, 0, 1, 0.41960785)
 polygon = PackedVector2Array(-138, 148, -138, 159, -61, 159, -50, 171, -50, 179, -12, 179, -12, 171, 0, 160, 129, 160, 129, 148)
@@ -384,6 +396,12 @@ position = Vector2(-36, 148)
 rotation = -1.5707964
 connects_to = "WaterworksLowerCheckpoint"
 rule = "Pulleys"
+
+[node name="ToSwampAboveWheel" parent="WaterworksBasin" unique_id=2046184005 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0.49803922, 1)
+position = Vector2(117, 154)
+connects_to = "SwampAboveWheel"
+rule = "WaterworksExitButton"
 
 [node name="WaterworksPulleyRoom" parent="." unique_id=1833512936 instance=ExtResource("1_ak1o5")]
 color = Color(1, 0.49803922, 0, 0.41960785)
