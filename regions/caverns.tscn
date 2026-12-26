@@ -127,7 +127,7 @@ rotation = 1.5468563
 texture = ExtResource("5_awt3r")
 script = ExtResource("6_vo5eh")
 connects_to = "CavernsLowRailRoom"
-rule = "Pulleys"
+rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CavernsMBPulleyButton" type="Sprite2D" parent="CavernsMoleBounce" unique_id=924202993 groups=["Events"]]

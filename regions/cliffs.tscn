@@ -110,19 +110,19 @@ script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CliffsIntro2Button" type="Sprite2D" parent="CliffsIntro3" unique_id=1428598287 groups=["Events"]]
-position = Vector2(898, 208)
+position = Vector2(899, 208)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToCliffsIntro2" type="Sprite2D" parent="CliffsIntro3" unique_id=154841372]
-position = Vector2(857, 211)
+position = Vector2(859, 211)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsIntro2"
-rule = "Pulleys | DirectionalBlocks"
+rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsIntro3ButtonAndBlock" type="Sprite2D" parent="CliffsIntro3" unique_id=1685403800 groups=["Events"]]
