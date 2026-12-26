@@ -71,11 +71,9 @@ connects_to = "TundraLeftIceWallBreakable"
 rule = "AbilityProgressiveRoll*3"
 
 [node name="ToTundraEntry" parent="TundraUpperJunction" unique_id=1368056621 instance=ExtResource("3_3ut71")]
-position = Vector2(615, 678)
+position = Vector2(611, 678)
 rotation = 1.5707964
-texture = ExtResource("5_xubqm")
 connects_to = "TundraEntry"
-bidirectional = true
 rule = "TundraLeftIceWall"
 
 [node name="ToTundraDizzyRollEast" parent="TundraUpperJunction" unique_id=1368702952 instance=ExtResource("3_3ut71")]
@@ -141,6 +139,12 @@ rule = "True"
 position = Vector2(656, 567)
 rule = "TundraPillarIceWall | (TundraDizzyRollIceWall & LowGravityWands)"
 
+[node name="ToCliffsIntro1" parent="TundraDizzyRollEast" unique_id=1129362271 instance=ExtResource("3_3ut71")]
+position = Vector2(719, 563)
+rotation = -1.5707964
+connects_to = "CliffsIntro1"
+rule = "TundraPillarWall & RepelStones"
+
 [node name="TundraDizzyRollWest" parent="." unique_id=831240186 instance=ExtResource("2_o0sfe")]
 position = Vector2(-199.00002, -270.00003)
 color = Color(1, 0, 0, 0.41960785)
@@ -178,6 +182,12 @@ rule = "True"
 position = Vector2(-199.00002, -270.00003)
 color = Color(1, 0, 0, 0.41960785)
 polygon = PackedVector2Array(589, 720, 589, 690, 601, 690, 637, 654, 649, 654, 655, 660, 673, 660, 691, 678, 727, 678, 733, 684, 745, 684, 745, 720, 721, 720, 715, 726, 691, 726, 685, 720, 661, 720, 655, 714, 643, 714, 637, 708, 607, 708, 595, 720)
+
+[node name="ToTundraUpperJunction" parent="TundraEntry" unique_id=909588394 instance=ExtResource("3_3ut71")]
+position = Vector2(621, 667)
+rotation = 4.705964
+connects_to = "TundraUpperJunction"
+rule = "TundraLeftIceWall & LowGravityWands"
 
 [node name="ToTundraShortcutJunction" parent="TundraEntry" unique_id=372873797 instance=ExtResource("3_3ut71")]
 position = Vector2(762, 721)
