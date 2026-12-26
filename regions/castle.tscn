@@ -638,7 +638,7 @@ position = Vector2(1, -214)
 texture = ExtResource("11_nm1fn")
 location_name = "Castle Golden Quill"
 location_id = 4001
-rule = "True"
+rule = "Lyre"
 
 [node name="ToCastleSpirePeak" parent="CastleMoonPainting" unique_id=883666091 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.16862746, 0.101960786, 1, 1)
