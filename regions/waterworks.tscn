@@ -357,7 +357,7 @@ position = Vector2(-239, 82)
 texture = SubResource("AtlasTexture_0k4sc")
 location_name = "Waterworks Blue Orb (8,9)"
 location_id = 3003
-rule = "Pulleys & AbilitySoulBond & ( WaterworksControlsBottom | (WaterworksControlsTop & Map))"
+rule = "Map & Pulleys & AbilitySoulBond & ( WaterworksControlsBottom | WaterworksControlsTop)"
 
 [node name="WaterworksAlcoveAccess" parent="WaterworksAlcoveOrb" unique_id=1072416305 instance=ExtResource("10_cjqmw")]
 position = Vector2(-98, 84)

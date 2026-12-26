@@ -48,6 +48,7 @@ texture = ExtResource("2_gs58u")
 metadata/_edit_lock_ = true
 
 [node name="Grid" type="TextureRect" parent="." unique_id=610514771]
+visible = false
 self_modulate = Color(1, 1, 1, 0.41960785)
 texture_filter = 1
 offset_left = -120.0
