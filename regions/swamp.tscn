@@ -667,7 +667,7 @@ rule = "SpringPlatforms"
 position = Vector2(588, -14)
 rotation = -1.5707964
 connects_to = "SwampShrine"
-rule = "SwampShrinePulleyActivate & AbilitySoulBond & Map"
+rule = "SwampShrinePulleyActivate & Map"
 
 [node name="SwampPulleySpring" parent="." unique_id=1864607642 instance=ExtResource("2_fsgfc")]
 color = Color(1, 0, 0, 0.41960785)

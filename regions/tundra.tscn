@@ -198,14 +198,7 @@ rule = "True"
 
 [node name="TundraRightIceWall" parent="TundraEntry" unique_id=1804652651 instance=ExtResource("4_g0ecf")]
 position = Vector2(739, 685)
-rule = "(SwingingHammers & (LowGravityWands | AbilitySelfInfusion)) | (TundraLeftIceWall & AbilitySelfInfusion & AbilityProgressiveRoll*3)"
-
-[node name="ToTundraLeftIceWallBreakable" parent="TundraEntry" unique_id=1021651370 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
-position = Vector2(597, 723)
-rotation = 1.5707964
-connects_to = "TundraLeftIceWallBreakable"
-rule = "AbilityDizzy & AbilityProgressiveRoll*3 & (LowGravityWands | AbilitySelfInfusion)"
+rule = "SwingingHammers & (LowGravityWands | AbilitySelfInfusion)"
 
 [node name="ToTundraGoatPuzzles" parent="TundraEntry" unique_id=186436773 instance=ExtResource("3_3ut71")]
 position = Vector2(578, 705)
@@ -394,7 +387,7 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(361, 456)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
-rule = "Goats & AbilityProgressiveRoll*3"
+rule = "(Goats | AbilitySelfInfusion) & AbilityProgressiveRoll*3"
 
 [node name="TundraWandJunction" parent="." unique_id=1411604242 instance=ExtResource("2_o0sfe")]
 color = Color(1, 0, 0, 0.41960785)
