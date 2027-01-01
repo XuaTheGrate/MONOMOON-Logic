@@ -311,13 +311,14 @@ static var item_to_name = {
 	Item.AbilityFrameLocking: "Ability: Frame Locking",
 	Item.AbilitySoulBond: "Ability: Extended Bounds",
 	Item.Braziers: "Braziers",
+	Item.ProgressiveAcornsSquirrels: "Progressive Acorns+Squirrels",
 	Item.Pulleys: "Pulleys",
 	Item.DirectionalBlocks: "Directional Blocks",
 	Item.BouncyFlowers: "Bouncy Flowers",
 	Item.MoonCrate: "Moon Crate",
 	Item.SlidingTiles: "Sliding Tiles",
 	Item.PullDownPlatforms: "Pull Down Platforms",
-	Item.ProgressiveAcornsSquirrels: "Progressive Acorns+Squirrels",
+	Item.Acorns: "Acorns",
 	Item.BlueCrystalTiles: "Blue Crystal Tiles",
 	Item.GreenCrystalTiles: "Green Crystal Tiles",
 	Item.YellowCrystalTiles: "Yellow Crystal Tiles",
@@ -343,7 +344,8 @@ static var item_to_name = {
 	Item.Armadillos: "Armadillos",
 	Item.Goats: "Goats",
 	Item.LilyBads: "LilyBads",
-	Item.Worms: "Worms"
+	Item.Worms: "Worms",
+	Item.Squirrels: "Squirrels"
 }
 
 #	"worlds.monomoon.options.ShuffleAbilities",
@@ -449,6 +451,89 @@ func compress_item(ast: ASTItem) -> Dictionary:
 					],
 					"filtered_resolution": false,
 					"args": {"item_name": "Crystal Tiles", "count": 1}
+				},
+			]
+		}
+	if item == Item.ProgressiveAcornsSquirrels and ast.count == 1:
+		return {
+			"rule": "Or",
+			"options": [],
+			"filtered_resolution": false,
+			"children": [
+				# mechanisms unshuffled, only acorn needed
+				{
+					"rule": "True_",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 0, "operator": "eq"},
+					],
+					"filtered_resolution": false
+				},
+				# mechanisms shuffled + creatures unshuffled
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 0, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": "Acorns", "count": 1}
+				},
+				# mechanisms shuffled + creatures shuffled
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 1, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": item_to_name[item], "count": ast.count}
+				},
+			]
+		}
+	if item == Item.ProgressiveAcornsSquirrels and ast.count == 2:
+		return {
+			"rule": "Or",
+			"options": [],
+			"filtered_resolution": false,
+			"children": [
+				# mechanisms unshuffled + creatures unshuffled
+				{
+					"rule": "True_",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 0, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 0, "operator": "eq"}
+					],
+					"filtered_resolution": false
+				},
+				# mechanisms unshuffled + creatures shuffled
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 0, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 1, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": "Squirrels", "count": 1}
+				},
+				# mechanisms shuffled + creatures unshuffled
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 0, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": "Acorns", "count": 1}
+				},
+				# mechanisms shuffled + creatures shuffled
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 1, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": item_to_name[item], "count": ast.count}
 				},
 			]
 		}
